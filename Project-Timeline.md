@@ -1,5 +1,3 @@
-# Project Timeline
-
 ## Week 1 (Jan 27 – Feb 2, 2026)
 - Class kickoff
 - Research different feature-based recommender systems
