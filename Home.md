@@ -11,7 +11,7 @@ This system generates product recommendations using semantic embeddings, vector 
 - Normalization Model: **My own Custom-trained model**
 - Re-Ranking Model: **cross-encoder/ms-marco-MiniLM-L-6-v2**
 
-
+Read more about these models [here](Description-of-Models#section-header)
 
 ---
 
