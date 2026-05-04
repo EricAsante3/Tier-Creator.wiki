@@ -17,17 +17,6 @@ This web application generates product recommendations using semantic embeddings
 
 ---
 
-## System Flow
-
-Offline:
-Products → Embedding (768d) → Normalize (384d) → Store
-
-Online:
-User Query → Embedding (384d) → Normalize (384d)
-           → ANN Search
-           → Re-Rank (Cross-Encoder)
-           → Return Result Products
-
 ## Key Features
 
 - Semantic search (beyond keyword matching)
