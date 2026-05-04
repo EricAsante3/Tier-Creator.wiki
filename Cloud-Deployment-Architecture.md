@@ -25,7 +25,7 @@ User Query → Embedding (384d) → Normalize (384d)
 
 
 **Flow:**
-## Products → Embedding (768d: title embedding + desc embedding) → Normalize (384d) → Store
+# Products → Embedding (768d: title embedding + desc embedding) → Normalize (384d) → Store
 
 **Details:**
 - Admins upload product data through an API  
