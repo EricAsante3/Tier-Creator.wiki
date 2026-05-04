@@ -1,6 +1,4 @@
-## Cloud Deployment Architecture
-
----
+# Cloud Deployment Architecture
 
 ### Online Pipeline (User Query Flow)
 
