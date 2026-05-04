@@ -11,7 +11,7 @@ This web application generates product recommendations using semantic embeddings
 
 ### Models Used
 
-- Text Embedding Model: **all-MiniLM-L6-v2**
+- Text Embedding Model: [**all-MiniLM-L6-v2**](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2).
 - Normalization Model: **My own Custom-trained model**
 - Re-Ranking Model: **cross-encoder/ms-marco-MiniLM-L-6-v2**
 
