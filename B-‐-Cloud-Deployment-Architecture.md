@@ -1,4 +1,4 @@
-## App Deployment Architecture
+## Cloud Deployment Architecture
 
 ---
 
