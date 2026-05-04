@@ -1,6 +1,6 @@
 # Full-Stack/ML Twin-Tower Recommendation System Web App
 ## Overview
-This system generates product recommendations using semantic embeddings, vector normalization, approximate nearest neighbor (ANN) search, and cross-encoder re-ranking.
+This web application generates product recommendations using semantic embeddings, vector normalization, approximate nearest neighbor (ANN) search, and cross-encoder re-ranking.
 
 
 | Screenshot 1 | Screenshot 2 |
