@@ -7,7 +7,7 @@
 <img src="https://raw.githubusercontent.com/EricAsante3/Tier-Creator/main/screenshots/Rec_query_diagram.jpg" width="700"/>
 
 **Flow:**
-User Query → Embedding (384d) → Normalize (384d)
+**User Query → Embedding (384d) → Normalize (384d)**
 
 **Details:**
 - User submits a search query through the UI  
