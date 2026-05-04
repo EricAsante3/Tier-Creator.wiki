@@ -106,6 +106,3 @@ This web application generates product recommendations using semantic embeddings
 | Ice Cream Scoop | Stainless steel scoop for ice cream servings |
 | iPhone | Latest model iPhone with advanced features and sleek design |
 | Android Smartphone | High-end Android smartphone with powerful performance |
-
-
----
