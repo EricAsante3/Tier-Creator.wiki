@@ -7,6 +7,11 @@ This web application generates product recommendations using semantic embeddings
 |-------------|-------------|
 | <img src="https://raw.githubusercontent.com/EricAsante3/Tier-Creator/main/screenshots/image1.png" width="700"/> | <img src="https://raw.githubusercontent.com/EricAsante3/Tier-Creator/main/screenshots/image2.png" width="700"/> |
 
+
+| Screenshot 3 | Screenshot 4 |
+|-------------|-------------|
+| <img src="https://raw.githubusercontent.com/EricAsante3/Tier-Creator/main/screenshots/image3.png" width="700"/> | <img src="https://raw.githubusercontent.com/EricAsante3/Tier-Creator/main/screenshots/image4.jpeg" width="700"/> |
+
 ---
 
 ## Models Used
