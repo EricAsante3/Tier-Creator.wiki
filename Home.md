@@ -14,6 +14,12 @@ This web application generates product recommendations using semantic embeddings
 
 ---
 
+## Frontend
+- Nextjs
+- Tailwind CSS
+- Framer Motion
+
+
 ## Models Used
 
 - Text Embedding Model: [**all-MiniLM-L6-v2**](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
