@@ -29,9 +29,9 @@ A cross-encoder model that takes a query and product pair as input and outputs a
 ---
 
 ### 🔹 Normalization Model  
-**Custom-trained model (ESCI Shopping Queries Dataset + Embedding Pipeline)**
+**Custom-trained normalization model**
 
-This normalization model is part of a custom retrieval pipeline trained using the **Amazon Science ESCI Shopping Queries Dataset** :contentReference[oaicite:0]{index=0}. The dataset contains large-scale query–product pairs annotated with **ESCI labels (Exact, Substitute, Complement, Irrelevant)** and is widely used for semantic product search and ranking research.
+This normalization model is trained using the [**Amazon Science ESCI Shopping Queries Dataset**](https://github.com/amazon-science/esci-data). The dataset contains large-scale query–product pairs annotated with **ESCI labels (Exact, Substitute, Complement, Irrelevant)** and is widely used for semantic product search and ranking research.
 
 ---
 
