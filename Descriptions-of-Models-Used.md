@@ -6,6 +6,7 @@
 A lightweight sentence-transformer model that converts text into dense semantic vectors (embeddings). It captures the meaning of product titles and descriptions so similar items are close in vector space.
 
 **Why this was chosen:**
+- Low Model Size
 - Fast inference (ideal for AWS Lambda)
 - Low memory footprint
 - Strong semantic performance for its size
@@ -19,6 +20,7 @@ A lightweight sentence-transformer model that converts text into dense semantic 
 A cross-encoder model that takes a query and product pair as input and outputs a relevance score. Unlike embeddings, it jointly evaluates both inputs, leading to more accurate ranking.
 
 **Why it’s used:**
+- Low Model Size
 - Improves precision after ANN retrieval
 - Captures deeper semantic relationships
 - Commonly used in production search systems for final ranking
