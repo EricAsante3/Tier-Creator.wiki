@@ -35,7 +35,7 @@ This normalization model is trained using the [**Amazon Science ESCI Shopping Qu
 
 ---
 
-### 🧠 What the model does
+### What the model does
 
 The normalization stage improves embedding quality before similarity search by:
 
@@ -46,7 +46,7 @@ The normalization stage improves embedding quality before similarity search by:
 
 ---
 
-### 🏗️ Training approach
+### Training approach
 
 The model was trained using a **two-tower retrieval paradigm**, similar to modern recommendation systems:
 
@@ -60,7 +60,7 @@ The model was trained using a **two-tower retrieval paradigm**, similar to moder
 
 ---
 
-### 🔧 Pipeline context
+### Pipeline context
 
 This normalization layer sits in the middle of the retrieval pipeline:
 
