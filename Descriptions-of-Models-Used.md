@@ -64,7 +64,7 @@ The model was trained using a **two-tower retrieval paradigm**, similar to moder
 
 This normalization layer sits in the middle of the retrieval pipeline:
 
-`Raw Text → Embedding Model → Normalization Layer → Vector Index (ANN Search)`
+`Raw Text → Embedding Model → Normalization Layer → Store/ANN Search`
 
 It ensures embeddings are:
 
